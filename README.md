@@ -10,6 +10,8 @@
 <p align="center">
   <a href="demo/trillioniar-launch-film-v3.mp4"><strong>▶ Watch the full 31-second film</strong></a>
   &nbsp;·&nbsp;
+  <a href="https://github.com/Abdulhadi446/trillioniar-launch-film/releases/latest"><strong>Download the .skill</strong></a>
+  &nbsp;·&nbsp;
   <a href="#quickstart">Render it yourself</a>
   &nbsp;·&nbsp;
   <a href="#examples">See the examples</a>
