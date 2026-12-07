@@ -1,29 +1,66 @@
-![The Trillioniar Academy launch film — animated preview](assets/hero.gif)
+<p align="center">
+  <a href="demo/trillioniar-launch-film-v3.mp4">
+    <img src="assets/hero.gif" width="380" alt="The Trillioniar Academy launch film — animated preview">
+  </a>
+</p>
 
 <h1 align="center">The Trillioniar Academy — Launch Film</h1>
 
 <p align="center">
-  <strong>A deterministic 31-second vertical launch film, rebuilt from HTML5 Canvas, Playwright, and FFmpeg.</strong><br>
+  <strong>A deterministic 31-second vertical launch film, built from scratch with HTML5 Canvas, Playwright, and FFmpeg.</strong><br>
   No timeline editor. No stock footage. No render farm. Just code you can read, change, and render again.
 </p>
 
 <p align="center">
-  <a href="demo/trillioniar-launch-film-v3.mp4"><strong>▶ Watch the full 31-second film</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Abdulhadi446/trillioniar-launch-film/releases/latest"><strong>Download the .skill</strong></a>
-  &nbsp;·&nbsp;
-  <a href="#quickstart">Render it yourself</a>
-  &nbsp;·&nbsp;
-  <a href="#examples">See the examples</a>
+  <a href="demo/trillioniar-launch-film-v3.mp4">
+    <img src="https://img.shields.io/badge/%E2%96%B6_WATCH_THE_FILM-31_SECONDS-B7FF35?style=for-the-badge&labelColor=050505" alt="Watch the 31-second film">
+  </a>
+  <a href="https://github.com/Abdulhadi446/trillioniar-launch-film/releases/latest">
+    <img src="https://img.shields.io/badge/%E2%AC%87_DOWNLOAD_.SKILL-v1.0.0-B7FF35?style=for-the-badge&labelColor=050505" alt="Download the packaged skill">
+  </a>
+  <a href="#quickstart">
+    <img src="https://img.shields.io/badge/%E2%8C%98_RENDER_IT-QUICKSTART-050505?style=for-the-badge" alt="Jump to the quickstart">
+  </a>
 </p>
 
 <p align="center">
-  <img alt="H.264" src="https://img.shields.io/badge/output-H.264%20%2B%20AAC-B7FF35?style=flat-square&labelColor=050505">
+  <img alt="H.264 + AAC" src="https://img.shields.io/badge/output-H.264%20%2B%20AAC-B7FF35?style=flat-square&labelColor=050505">
   <img alt="1080x1920" src="https://img.shields.io/badge/frame-1080%C3%971920?style=flat-square&color=050505">
   <img alt="30 fps" src="https://img.shields.io/badge/fps-30-B7FF35?style=flat-square&labelColor=050505">
-  <img alt="HTML5 Canvas" src="https://img.shields.io/badge/rendered%20with-HTML5%20Canvas-050505?style=flat-square">
+  <img alt="GitHub stars" src="https://img.shields.io/github/stars/Abdulhadi446/trillioniar-launch-film?style=flat-square&label=stars&labelColor=050505&color=B7FF35">
+  <img alt="Latest release" src="https://img.shields.io/github/v/release/Abdulhadi446/trillioniar-launch-film?style=flat-square&label=release&labelColor=050505&color=B7FF35">
   <img alt="MIT License" src="https://img.shields.io/badge/license-MIT-B7FF35?style=flat-square&labelColor=050505">
 </p>
+
+> [!TIP]
+> **First time here?** Watch the [31-second film](demo/trillioniar-launch-film-v3.mp4) with sound, then jump to the [Quickstart](#quickstart) to render it locally.
+
+## Pick your path
+
+| I want to… | Start here |
+|:---|:---|
+| 🎬 **Watch the finished film** | [31 seconds · sound on](demo/trillioniar-launch-film-v3.mp4) |
+| ⚡ **Install the packaged agent skill** | [v1.0.0 · 1.1 MB](https://github.com/Abdulhadi446/trillioniar-launch-film/releases/latest) |
+| 🛠️ **Render the film myself** | [Quickstart](#quickstart) |
+| 🎨 **Swap the brand color** | [Brand-swap example](examples/02-brand-swap.md) |
+| 🎙️ **Fit a new voiceover** | [Voiceover example](examples/03-new-voiceover.md) |
+| 🧩 **Use it inside an agent** | [Agent-skill example](examples/04-agent-skill.md) |
+
+<details>
+<summary><strong>Contents</strong></summary>
+
+- [What this is](#what-this-is)
+- [Story beats](#story-beats)
+- [Quickstart](#quickstart)
+- [Examples](#examples)
+- [Project structure](#project-structure)
+- [How the render works](#how-the-render-works)
+- [Customization map](#customization-map)
+- [Verification](#verification)
+- [Known constraints](#known-constraints)
+- [Credits](#credits)
+
+</details>
 
 ---
 
@@ -47,20 +84,24 @@ The film is a pure function of time. `render(t)` draws any frame for any moment,
 | **Source** | One HTML file + one voiceover + one logo |
 | **Runtime** | ~90 seconds for the full render on a normal laptop |
 
-<p align="center">
-  <a href="demo/trillioniar-launch-film-v3.mp4">
-    <img src="assets/still-hook.jpg" width="220" alt="Hook scene">
-  </a>
-  <a href="demo/trillioniar-launch-film-v3.mp4">
-    <img src="assets/still-network.jpg" width="220" alt="Chat to agent network morph">
-  </a>
-  <a href="demo/trillioniar-launch-film-v3.mp4">
-    <img src="assets/still-academy.jpg" width="220" alt="The Trillioniar Academy brand scene">
-  </a>
-  <a href="demo/trillioniar-launch-film-v3.mp4">
-    <img src="assets/still-cta.jpg" width="220" alt="Comment AI call to action">
-  </a>
-</p>
+### The film, in six frames
+
+| **01 · Hook** | **02 · Shift** | **03 · Loop** |
+|:---:|:---:|:---:|
+| [<img src="assets/still-hook.jpg" width="220" alt="Hook scene">](demo/trillioniar-launch-film-v3.mp4) | [<img src="assets/still-network.jpg" width="220" alt="Chat to agent network morph">](demo/trillioniar-launch-film-v3.mp4) | [<img src="assets/still-loop.jpg" width="220" alt="Reason, plan, use tools, execute">](demo/trillioniar-launch-film-v3.mp4) |
+| <sub><code>0.0–4.5 s</code><br>“Stop using AI like it’s just a chatbot.”</sub> | <sub><code>4.2–7.7 s</code><br>Chat dissolves into a live agent network.</sub> | <sub><code>7.4–12.7 s</code><br>Reason → Plan → Use Tools → Execute.</sub> |
+
+| **04 · Audience** | **05 · Academy** | **06 · CTA** |
+|:---:|:---:|:---:|
+| [<img src="assets/still-audience.jpg" width="220" alt="Students, developers, entrepreneurs, professionals">](demo/trillioniar-launch-film-v3.mp4) | [<img src="assets/still-academy.jpg" width="220" alt="The Trillioniar Academy brand scene">](demo/trillioniar-launch-film-v3.mp4) | [<img src="assets/still-cta.jpg" width="220" alt="Comment AI call to action">](demo/trillioniar-launch-film-v3.mp4) |
+| <sub><code>12.4–18.6 s</code><br>Four audience tiles. “Understand. Build. Apply.”</sub> | <sub><code>18.3–26.6 s</code><br>Logo, session offer, and launch date.</sub> | <sub><code>26.3–31.0 s</code><br>Comment “AI” for the registration link.</sub> |
+
+### What’s in the box
+
+| 🎬 **The film** | 🧰 **The kit** | 🤖 **The skill** |
+|:---:|:---:|:---:|
+| A finished 1080×1920 MP4, an animated preview, and six storyboard stills. | One HTML canvas source, the Playwright renderer, the FFmpeg encode pipeline, and the synthesized soundtrack. | `SKILL.md`, a long-form reproduction guide, and three worked example walkthroughs for agents. |
+| [Watch the film →](demo/trillioniar-launch-film-v3.mp4) | [Read the source →](src/film.template.html) | [Download the .skill →](https://github.com/Abdulhadi446/trillioniar-launch-film/releases/latest) |
 
 ---
 
@@ -112,11 +153,8 @@ pip install -r requirements.txt
 playwright install chromium
 ```
 
-You also need:
-
-- **FFmpeg 6+** on `PATH`
-- **Inter** installed system-wide for the exact reference look
-- Optional: **Space Grotesk** for the headline font
+> [!IMPORTANT]
+> **System requirements:** **FFmpeg 6+** on `PATH`, and **Inter** installed system-wide for the exact reference look. **Space Grotesk** is optional and used for the headline font when available.
 
 ### 3. Render the whole film
 
